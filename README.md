@@ -284,9 +284,6 @@ Use the `simulate_attack.py` script from your original repo to create a controll
 
 Apache-2.0 License - see original repository
 
-## 🙏 Acknowledgments
-
-Built upon the excellent foundation from [Abhiram-20-max/ransomware-pre-detection](https://github.com/Abhiram-20-max/ransomware-pre-detection)
 
 ## 📬 Contact
 
